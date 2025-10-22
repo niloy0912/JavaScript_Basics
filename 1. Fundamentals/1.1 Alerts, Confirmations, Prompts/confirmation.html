@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmation</title>
+</head>
+<body bgcolor="black">
+    <input type="button" onclick="show_confirm()" value="Confirm"> 
+    <!-- Example of a simple confirmation box  -->
+    <script>
+        function show_confirm() {
+            let user_response = confirm("Do you want to proceed?");
+            if (user_response == true) {
+                document.write("You pressed OK!");
+            } else {
+                document.write("You pressed Cancel!");
+            }
+        }    
+    </script>
+</body>
+</html>
